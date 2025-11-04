@@ -1,0 +1,6 @@
+{
+  "rules": {
+    ".read": "auth != null",  // 2025-11-17
+    ".write": "auth != null",  // 2025-11-17
+  }
+}
